@@ -1,0 +1,28 @@
+stage,output
+Researcher,"RESEARCH FINDINGS
+Top three product categories by calculated order value:
+- Colors: ₹1,005,645.00
+- Soft Toys: ₹740,831.00
+- Sweets: ₹733,842.00
+Values are calculated using quantity multiplied by unit price."
+Analyst,"ANALYSIS RESULTS
+- Records analysed: 1000
+- Total calculated order value: ₹3,520,984.00
+- Average calculated order value: ₹3,520.98
+- Total quantity: 3045
+Top cities:
+- Imphal: ₹125,854.00
+- Kavali: ₹109,979.00
+- Dhanbad: ₹93,813.00"
+Writer,"W1D5 EXECUTIVE SUMMARY
+
+Dataset: 1000 order records.
+Total calculated order value: ₹3,520,984.00.
+Average calculated order value: ₹3,520.98.
+Total quantity: 3045.
+
+Leading categories: Colors, Soft Toys, Sweets.
+
+The Researcher identified leading categories, the Analyst calculated business KPIs, and the Writer prepared this report.
+
+Note: This is a deterministic mock-LLM demonstration, not a live AI-generated analysis. Order value is calculated as quantity multiplied by unit price."
