@@ -1,0 +1,79 @@
+WEEK 1 DAY 4 - EDA SUMMARY
+============================================================
+
+DATASET SHAPE
+(1000, 21)
+
+DATASET INFORMATION
+<class 'pandas.DataFrame'>
+RangeIndex: 1000 entries, 0 to 999
+Data columns (total 21 columns):
+ #   Column            Non-Null Count  Dtype         
+---  ------            --------------  -----         
+ 0   Order_ID          1000 non-null   string        
+ 1   Customer_ID       1000 non-null   str           
+ 2   Product_ID        1000 non-null   string        
+ 3   Quantity          1000 non-null   int64         
+ 4   Order_Date        1000 non-null   datetime64[us]
+ 5   Order_Time        1000 non-null   str           
+ 6   Delivery_Date     1000 non-null   datetime64[us]
+ 7   Delivery_Time     1000 non-null   str           
+ 8   Location          1000 non-null   str           
+ 9   Occasion_order    1000 non-null   str           
+ 10  Name              1000 non-null   str           
+ 11  City              1000 non-null   str           
+ 12  Contact_Number    1000 non-null   string        
+ 13  Email             1000 non-null   str           
+ 14  Gender            1000 non-null   str           
+ 15  Address           1000 non-null   str           
+ 16  Product_Name      1000 non-null   str           
+ 17  Category          1000 non-null   str           
+ 18  Price (INR)       1000 non-null   int64         
+ 19  Occasion_product  1000 non-null   str           
+ 20  Order_Value       1000 non-null   int64         
+dtypes: datetime64[us](2), int64(3), str(13), string(3)
+memory usage: 322.5 KB
+
+
+DESCRIPTIVE STATISTICS
+       Order_ID Customer_ID Product_ID     Quantity                  Order_Date Order_Time               Delivery_Date Delivery_Time  Location Occasion_order        Name    City Contact_Number                             Email Gender                              Address Product_Name Category  Price (INR) Occasion_product  Order_Value
+count      1000        1000       1000  1000.000000                        1000       1000                        1000          1000      1000           1000        1000    1000           1000                              1000   1000                                 1000         1000     1000  1000.000000             1000  1000.000000
+unique     1000         100         70          NaN                         NaN        994                         NaN           993       301              7         100      86            100                               100      2                                  100           68        7          NaN                7          NaN
+top           1        C044         23          NaN                         NaN    5:03:06                         NaN      10:03:32  Bareilly    Anniversary  Seher Mann  Imphal     9843970658  vardaniyakaran@krishnamurthy.com   Male  H.No. 146, Ram Chowk\nMeerut-776118    Quia Gift   Colors          NaN      Anniversary          NaN
+freq          1          17         27          NaN                         NaN          2                         NaN             3         9            205          17      29             17                                17    509                                   17           27      273          NaN              205          NaN
+mean        NaN         NaN        NaN     3.045000  2023-06-12 01:09:07.200000        NaN  2023-06-17 13:52:19.200000           NaN       NaN            NaN         NaN     NaN            NaN                               NaN    NaN                                  NaN          NaN      NaN  1156.108000              NaN  3520.984000
+min         NaN         NaN        NaN     1.000000         2023-01-01 00:00:00        NaN         2023-01-02 00:00:00           NaN       NaN            NaN         NaN     NaN            NaN                               NaN    NaN                                  NaN          NaN      NaN   203.000000              NaN   203.000000
+25%         NaN         NaN        NaN     2.000000         2023-03-01 00:00:00        NaN         2023-03-06 18:00:00           NaN       NaN            NaN         NaN     NaN            NaN                               NaN    NaN                                  NaN          NaN      NaN   743.000000              NaN  1557.750000
+50%         NaN         NaN        NaN     3.000000         2023-06-01 12:00:00        NaN         2023-06-07 00:00:00           NaN       NaN            NaN         NaN     NaN            NaN                               NaN    NaN                                  NaN          NaN      NaN  1199.000000              NaN  2984.000000
+75%         NaN         NaN        NaN     4.000000         2023-09-02 00:00:00        NaN         2023-09-09 00:00:00           NaN       NaN            NaN         NaN     NaN            NaN                               NaN    NaN                                  NaN          NaN      NaN  1638.000000              NaN  5088.000000
+max         NaN         NaN        NaN     5.000000         2023-12-29 00:00:00        NaN         2024-01-07 00:00:00           NaN       NaN            NaN         NaN     NaN            NaN                               NaN    NaN                                  NaN          NaN      NaN  1977.000000              NaN  9885.000000
+std         NaN         NaN        NaN     1.429342                         NaN        NaN                         NaN           NaN       NaN            NaN         NaN     NaN            NaN                               NaN    NaN                                  NaN          NaN      NaN   536.450823              NaN  2452.071634
+
+MISSING VALUES
+Order_ID            0
+Customer_ID         0
+Product_ID          0
+Quantity            0
+Order_Date          0
+Order_Time          0
+Delivery_Date       0
+Delivery_Time       0
+Location            0
+Occasion_order      0
+Name                0
+City                0
+Contact_Number      0
+Email               0
+Gender              0
+Address             0
+Product_Name        0
+Category            0
+Price (INR)         0
+Occasion_product    0
+Order_Value         0
+
+TOTAL MISSING VALUES: 0
+
+ORDER DATE RANGE
+Start: 2023-01-01 00:00:00
+End: 2023-12-29 00:00:00
