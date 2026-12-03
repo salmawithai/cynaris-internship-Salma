@@ -1,29 +1,35 @@
-# cynaris-internship-Salma
+﻿# Multi-Agent AI/ML Internship Project
 
-## Week 1 — Day 1: Environment Setup
+## Project Overview
+This repository contains my AI/ML internship learning activities and a CrewAI-based multi-agent project.
 
-### Project
+## Technology Stack
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Jupyter Notebook
+- CrewAI
+- Git and GitHub
 
-Multi-Agent System with CrewAI
+## Project Structure
+- data/: Raw and processed datasets
+- src/: Python source code
+- notebooks/: Jupyter notebooks
+- tests/: Test cases
+- docs/: Documentation and evidence
+- results/: Generated outputs
+- weeks/: Daily internship tasks
+- projects/: Main multi-agent project
 
-### Environment
-
-- Python: 3.12.10
-- Git: 2.50.0
-- Docker: 29.9.2
-- CrewAI: 1.15.32
-
-### Setup Verification
-
-The Day 1 environment verification script ran successfully.
-
-### Run the verification script
-
+## Environment Setup
 ```powershell
-.\.venv\Scripts\python.exe src\project_task_day1.py
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
 ```
 
-### Day 1 Deliverable
-
-- Environment verification output screenshot
-- Project setup notes documented in README.md
+## Internship Progress
+- Week 1: In progress
